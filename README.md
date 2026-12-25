@@ -4,30 +4,30 @@ I'm a PhD Scholar in Electrical Engineering at NIT Kurukshetra, working on Artif
 
 <p>
   <a href="https://www.linkedin.com/in/prasanna-kumar-pandey"><img src="assets/link-linkedin.svg" height="42" alt="LinkedIn"></a>
-  <a href="https://github.com/prasanna6110/?tab=repositories"><img src="assets/link-repos.svg" height="42" alt="All repositories"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/?tab=repositories"><img src="assets/link-repos.svg" height="42" alt="All repositories"></a>
 </p>
 
 ## AgentML Studio
 
-<a href="https://github.com/prasanna6110/AgentML-Studio"><img src="assets/cover-agentml.png" width="100%" alt="AgentML Studio: six agents plan, train, critique and report on a model"></a>
+<a href="https://github.com/prasanna-kumar-pandey/AgentML-Studio"><img src="assets/cover-agentml.png" width="100%" alt="AgentML Studio: six agents plan, train, critique and report on a model"></a>
 
 Give it a dataset and a goal in plain English. Six agents plan the work, check the data, build features, train and tune the models, and write the report. It also answers questions about your PDFs and cites the page. Runs with OpenAI, Gemini or a local Llama, and in an offline demo mode without a key.
 
-**[See the code and screenshots](https://github.com/prasanna6110/AgentML-Studio)**
+**[See the code and screenshots](https://github.com/prasanna-kumar-pandey/AgentML-Studio)**
 
 ## Free courses
 
 Seven day-wise courses and one complete DSA collection. Every day has notes, runnable programs and practice questions. Pick a cover to start.
 
 <p align="center">
-  <a href="https://github.com/prasanna6110/Python-Zero-to-Advanced"><img src="assets/cover-python.png" width="49%" alt="Python: 128 days, 384 programs"></a>
-  <a href="https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced"><img src="assets/cover-ml.png" width="49%" alt="Machine Learning: 103 days, 309 programs"></a>
-  <a href="https://github.com/prasanna6110/MATLAB-Zero-to-Advanced"><img src="assets/cover-matlab.png" width="49%" alt="MATLAB: 107 days, 329 scripts"></a>
-  <a href="https://github.com/prasanna6110/SQL-Zero-to-Advanced"><img src="assets/cover-sql.png" width="49%" alt="SQL: 107 days, 321 queries"></a>
-  <a href="https://github.com/prasanna6110/C-Programming-Zero-to-Advanced"><img src="assets/cover-c.png" width="49%" alt="C: 109 days, 329 source files"></a>
-  <a href="https://github.com/prasanna6110/CPP-Zero-to-Advanced"><img src="assets/cover-cpp.png" width="49%" alt="C++: 119 days, 361 source files"></a>
-  <a href="https://github.com/prasanna6110/Java-Zero-to-Advanced"><img src="assets/cover-java.png" width="49%" alt="Java: 118 days, 354 source files"></a>
-  <a href="https://github.com/prasanna6110/DSA-with-Java"><img src="assets/cover-dsa.png" width="49%" alt="DSA in Java: 648 solved problems"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/Python-Zero-to-Advanced"><img src="assets/cover-python.png" width="49%" alt="Python: 128 days, 384 programs"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/Machine-Learning-Zero-to-Advanced"><img src="assets/cover-ml.png" width="49%" alt="Machine Learning: 103 days, 309 programs"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/MATLAB-Zero-to-Advanced"><img src="assets/cover-matlab.png" width="49%" alt="MATLAB: 107 days, 329 scripts"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/SQL-Zero-to-Advanced"><img src="assets/cover-sql.png" width="49%" alt="SQL: 107 days, 321 queries"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/C-Programming-Zero-to-Advanced"><img src="assets/cover-c.png" width="49%" alt="C: 109 days, 329 source files"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/CPP-Zero-to-Advanced"><img src="assets/cover-cpp.png" width="49%" alt="C++: 119 days, 361 source files"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/Java-Zero-to-Advanced"><img src="assets/cover-java.png" width="49%" alt="Java: 118 days, 354 source files"></a>
+  <a href="https://github.com/prasanna-kumar-pandey/DSA-with-Java"><img src="assets/cover-dsa.png" width="49%" alt="DSA in Java: 648 solved problems"></a>
 </p>
 
 <img src="assets/days-chart.svg" width="100%" alt="Lines of code for each of the 791 course days, grouped by course">
