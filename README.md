@@ -1,4 +1,4 @@
-<img src="assets/power-lines.svg" width="100%" alt="Prasanna Kumar Pandey, PhD Scholar in Electrical Engineering at NIT Kurukshetra, working on Artificial Neural Networks. Power lines at dusk with light moving along the wires.">
+<img src="assets/name-light.svg" width="100%" alt="Prasanna Kumar Pandey, PhD Scholar in Electrical Engineering at NIT Kurukshetra, working on Artificial Neural Networks. The name lights up like a filament as current runs along a wire below it.">
 
 I'm a PhD Scholar in Electrical Engineering at NIT Kurukshetra, working on Artificial Neural Networks (ANN). I build AI tools, and I write free courses that take a student from the first line of code to advanced work, one day at a time.
 
