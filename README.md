@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="Prasanna Kumar Pandey. Electrical engineering and machine learning, NIT Kurukshetra.">
+<img src="assets/hero.svg" width="100%" alt="Prasanna Kumar Pandey. PhD scholar, electrical engineering and machine learning, NIT Kurukshetra.">
 
-I'm in electrical engineering at NIT Kurukshetra, working on machine learning. I build AI tools, and I write free courses that take a student from the first line of code to advanced work, one day at a time.
+I'm a PhD scholar in electrical engineering at NIT Kurukshetra, working on machine learning. I build AI tools, and I write free courses that take a student from the first line of code to advanced work, one day at a time.
 
 <p>
   <a href="https://www.linkedin.com/in/prasanna-kumar-pandey"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
