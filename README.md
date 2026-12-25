@@ -4,6 +4,7 @@ I'm a PhD Scholar in Electrical Engineering at NIT Kurukshetra, working on Artif
 
 <p>
   <a href="https://www.linkedin.com/in/prasanna-kumar-pandey"><img src="assets/link-linkedin.svg" height="42" alt="LinkedIn"></a>
+  <a href="https://scholar.google.com/citations?user=Y0SLxo4AAAAJ"><img src="assets/link-scholar.svg" height="42" alt="Google Scholar"></a>
   <a href="https://github.com/prasanna-kumar-pandey/?tab=repositories"><img src="assets/link-repos.svg" height="42" alt="All repositories"></a>
 </p>
 
@@ -53,6 +54,6 @@ These graphs are the real output of programs in the MATLAB and Machine Learning 
 
 ## Get in touch
 
-Studying from one of the courses and stuck on a day? Found a mistake? Want to work on something at the edge of power systems and AI? Message me on **[LinkedIn](https://www.linkedin.com/in/prasanna-kumar-pandey)**, or open an issue on the repository.
+Studying from one of the courses and stuck on a day? Found a mistake? Want to work on something at the edge of power systems and AI? Message me on **[LinkedIn](https://www.linkedin.com/in/prasanna-kumar-pandey)**, or open an issue on the repository. My research profile is on **[Google Scholar](https://scholar.google.com/citations?user=Y0SLxo4AAAAJ)**.
 
 If a course helped you, a ⭐ helps the next student find it.
