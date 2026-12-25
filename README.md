@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="Prasanna Kumar Pandey. PhD scholar, electrical engineering and machine learning, NIT Kurukshetra.">
+<img src="assets/power-to-neural.svg" width="100%" alt="Prasanna Kumar Pandey, PhD Scholar in Electrical Engineering at NIT Kurukshetra, working on Artificial Neural Networks. Power lines at dusk run into a neural network.">
 
-I'm a PhD scholar in electrical engineering at NIT Kurukshetra, working on machine learning. I build AI tools, and I write free courses that take a student from the first line of code to advanced work, one day at a time.
+I'm a PhD Scholar in Electrical Engineering at NIT Kurukshetra, working on Artificial Neural Networks (ANN). I build AI tools, and I write free courses that take a student from the first line of code to advanced work, one day at a time.
 
 <p>
   <a href="https://www.linkedin.com/in/prasanna-kumar-pandey"><img src="assets/link-linkedin.svg" height="42" alt="LinkedIn"></a>
@@ -45,6 +45,7 @@ These graphs are the real output of programs in the MATLAB and Machine Learning 
 | | |
 |---|---|
 | **Languages** | Python, MATLAB, SQL, C, C++, Java |
+| **Research** | Artificial Neural Networks (ANN) |
 | **Machine learning** | PyTorch, scikit-learn, NumPy, pandas |
 | **LLMs and agents** | OpenAI, Gemini, Ollama, retrieval over PDFs, tool calling |
 | **Electrical engineering** | Simulink, signal processing, control systems |
